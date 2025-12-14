@@ -1,0 +1,5 @@
+ngrok_server/.env
+ngrok_client/.env
+mysql-data
+.vscode
+tos.response

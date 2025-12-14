@@ -1,0 +1,25 @@
+method = HttpMethod.GET
+url = "http://localhost:8080/register"
+https = Https['HTTP/1.1']
+headers = { '': '' }
+params = { '': '' }
+timeout = 30
+timeoutType = TimeOutType.s
+requestDataType = RequestDataType.none
+formData = { '': '' }
+urlEncoded = { '': '' }
+nonce = 'KHSMc99qXWcrpmmXxG9v1LzeNL01KPXl'  
+examples = []
+//*-----|****|-----*//
+method = HttpMethod.GET
+url = "http://localhost:8080/respond/5a372d18-0c67-4db8-90cc-fc85d3eb4d88/home"
+https = Https['HTTP/1.1']
+headers = { '': '' }
+params = { '': '' }
+timeout = 30
+timeoutType = TimeOutType.s
+requestDataType = RequestDataType.none
+formData = { '': '' }
+urlEncoded = { '': '' }
+nonce = 'ycRz31TBqRCC3G9yXGoL1n7PPb06EiT1'  
+examples = []
